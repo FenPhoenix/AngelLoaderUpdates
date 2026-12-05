@@ -1,0 +1,3 @@
+ - Fixed: The FM Archive Paths list would eat the mouse scroll wheel input on Initial Settings screen, making scrolling down annoying.
+ - The Initial Settings window now sizes its height to fit the screen if possible, for a better experience than the tiny 720p-safe height it used to have.
+ - In the scanner, certain files (fm.ini, mod.ini, fminfo.xml) were not being scanned for metadata if the FM was in a folder (not an archive) and Size was not being scanned for (this could happen for rescanning title, author, or release date from the Edit FM tab, or just when scanning manually and not selecting Size).
